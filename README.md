@@ -2,7 +2,6 @@
 ### 🌐 Website Branch
 
 > _Empowering smart cities with intelligent traffic control and instant emergency response._
-
 ---
 
 ## 🧭 Overview
